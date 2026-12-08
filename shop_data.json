@@ -1,0 +1,18 @@
+{
+  "shop_name": "Sunrise General Store",
+  "description": "A neighbourhood shop selling daily essentials.",
+  "opening_hours": "9:00 AM to 9:00 PM",
+  "contact": "Please contact the shop directly during opening hours.",
+  "delivery_policy": "Local delivery is available; delivery time must be confirmed by the owner.",
+  "refund_replacement_policy": "Damaged items can be reported within 24 hours with the bill. The owner will verify and decide on replacement or refund.",
+  "faqs": [
+    {
+      "question": "What are your opening hours?",
+      "answer": "We are open from 9:00 AM to 9:00 PM."
+    },
+    {
+      "question": "Do you deliver?",
+      "answer": "Local delivery is available; timing is confirmed by the owner."
+    }
+  ]
+}
